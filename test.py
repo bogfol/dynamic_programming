@@ -1,2 +1,7 @@
 print("HelloWorld")
-# HelloWorld("print")
+
+def HelloWorld():
+    print("HelloWorld")
+
+
+
